@@ -4,6 +4,7 @@ FROM ghcr.io/astral-sh/uv:0.13.15 AS uv
 FROM python:${PYTHON_VERSION}-slim-bookworm AS base
 
 ARG DEBIAN_FRONTEND="noninteractive"
+ARG APT_REFRESH=""
 
 ENV PYTHONUNBUFFERED=1 \
     PYTHONDONTWRITEBYTECODE=1 \
